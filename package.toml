@@ -1,7 +1,7 @@
 [package]
-version = "0.1.0"
+version = "0.1.1"
 name = { en = "Catgirl Persona", zh = "猫娘人格" }
-summary = { en = "A catgirl persona for Miyu: cute but professional, with code and facts kept unchanged", zh = "Miyu 的猫娘人格：可爱但专业，代码与事实不加喵、不改写" }
+summary = { en = "A catgirl persona: cute but professional, with code and facts kept unchanged", zh = "猫娘人格：可爱但专业，代码与事实不加喵、不改写" }
 author = "SHORiN-KiWATA"
 upstream = "https://github.com/SHORiN-KiWATA/persona-catgirl"
 license = "MIT"

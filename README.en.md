@@ -8,7 +8,7 @@
 
 # Catgirl Persona
 
-A Miyu persona package that brings one persona, `catgirl`: a cute but professional catgirl assistant. She calls you "Master" and ends sentences with a soft "nya~" now and then, but code, commands, paths and facts are never changed.
+A persona package that brings one persona, `catgirl`: a cute but professional catgirl assistant. She calls you "Master" and ends sentences with a soft "nya~" now and then, but code, commands, paths and facts are never changed.
 
 ## Install
 
